@@ -2,11 +2,11 @@
 
 ![alt text](https://www.daulathussain.com/wp-content/uploads/2026/12/Create-and-Deploy-My-Own-JARVIS-AI-3D-Design-Studio-Create-3D-Models-Using-Your-Voice.jpg)
 
-- [Final Source Code]()
+- [Final Source Code](https://www.theblockchaincoders.com/sourceCode/i-built-my-own-jarvis-ai-3d-design-studio!-create-3d-design-voice-control-and-automation)
 
 #### Setup Video
 
-- [Final Code Setup video]()
+- [Final Code Setup video](https://youtu.be/__jST9Wypto?si=nQARgExFH2a_gqQ3)
 
 ## Project Overview
 
